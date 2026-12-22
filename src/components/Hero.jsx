@@ -12,7 +12,7 @@ const Hero = () => {
       aria-labelledby="hero-heading"
     >
       <div className="max-w-5xl mx-auto flex flex-col-reverse md:flex-row items-center gap-10 md:gap-14">
-        <div className="flex-1 text-center md:text-left space-y-8">
+        <div className="flex-1 text-center space-y-8">
           <h1
             id="hero-heading"
             className="text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tight text-terminal-text-primary font-sans"
@@ -21,12 +21,12 @@ const Hero = () => {
           </h1>
 
           <p className="text-base md:text-lg text-terminal-green font-mono">
-            [ Developer Experience • Product Led Growth • Product Leader ]
+            Product Led Growth • Product Leader • Developer Experience
           </p>
 
           <div className="space-y-6 mt-8">
-            <p className="text-base md:text-lg text-terminal-text-secondary font-sans leading-relaxed max-w-2xl mx-auto md:mx-0">
-              Hey there! 👋  I'm a 0→1 builder with 14 years in Product, Developer Relations, and PLG growth, plus 10 years hands-on as an engineer. I've scaled APIs from hundreds to millions of requests, grown open-source communities from the ground up, and built the product and developer experience early-stage companies need from day one.
+            <p className="text-base md:text-lg text-terminal-text-secondary font-sans leading-relaxed max-w-2xl mx-auto">
+              I'm a 0→1 builder with 14 years in Product, Developer Relations, and PLG growth, plus 10 years hands-on as an engineer. I've scaled APIs from hundreds to millions of requests, grown open-source communities from the ground up, and built the product and developer experience early-stage companies need from day one.
             </p>
             <div className="mt-4">
               <MyModal />

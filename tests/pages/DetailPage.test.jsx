@@ -23,7 +23,7 @@ describe("DetailPage", () => {
     expect(
       screen.getByRole("heading", { level: 1, name: "PLG Growth" })
     ).toBeInTheDocument();
-    expect(screen.getByText(/turn API users into paying/)).toBeInTheDocument();
+    expect(screen.getByText(/turn developers into users/)).toBeInTheDocument();
 
     const crumbs = screen.getByRole("navigation", { name: "Breadcrumb" });
     expect(within(crumbs).getByRole("link", { name: "competencies" })).toHaveAttribute(
@@ -82,5 +82,13 @@ describe("DetailPage", () => {
     expect(
       screen.getByRole("heading", { name: /no such file or directory/i })
     ).toBeInTheDocument();
+  });
+});
+
+describe("DetailPage without proof links", () => {
+  it("should hide the proof section when a page has no links", () => {
+    renderDetail("/competencies/strategy");
+    expect(screen.getByRole("region", { name: "/experience" })).toBeInTheDocument();
+    expect(screen.queryByRole("region", { name: "/proof" })).not.toBeInTheDocument();
   });
 });

@@ -33,7 +33,7 @@ describe("detail page content", () => {
 
   it("should only link to https URLs", () => {
     Object.entries(details).forEach(([slug, { links }]) => {
-      expect(links.length, slug).toBeGreaterThan(0);
+      expect(Array.isArray(links), slug).toBe(true);
       links.forEach(({ label, url }) => {
         expect(label, slug).toBeTruthy();
         expect(url, slug).toMatch(/^https:\/\//);

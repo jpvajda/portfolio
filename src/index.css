@@ -16,6 +16,8 @@
   --terminal-yellow: #ffff55;
   --terminal-blue: #5555ff;
   --terminal-line: rgba(243, 239, 232, 0.12);
+  /* Pale terminal-green dots for the page background (kept faint so text stays readable). */
+  --terminal-dot: rgba(127, 255, 0, 0.11);
 }
 
 /* Base styles */
@@ -24,9 +26,11 @@ body {
   font-family: "Outfit", ui-sans-serif, system-ui, sans-serif;
   background-color: var(--terminal-bg-primary);
   background-image:
+    radial-gradient(var(--terminal-dot) 1px, transparent 1.15px),
     radial-gradient(ellipse 70% 45% at 100% -8%, rgba(127, 255, 0, 0.1), transparent 52%),
     radial-gradient(ellipse 50% 40% at -8% 18%, rgba(36, 64, 18, 0.45), transparent 58%);
-  background-attachment: fixed;
+  background-size: 8px 8px, auto, auto;
+  background-attachment: scroll, fixed, fixed;
   color: var(--terminal-text-primary);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;

@@ -21,61 +21,143 @@ export const details = {
   /* ---------- Competencies ---------- */
   "product-management": {
     summary:
-      "14 years shipping developer products. First product hire twice, at Sixtyfour and Ethopass.",
+      "14 years of product leadership across 8 companies, from SendGrid to Sixtyfour. First product hire at Ethopass and Sixtyfour.",
     work: [
       {
         org: "sixtyfour",
         points: [
-          "Doubled MRR in 6 months as the first product hire",
-          "Shipped features 10x faster with AI-assisted development",
+          "Built the PLG motion as the first product hire: acquisition funnel, onboarding and expansion loops",
+          "Doubled MRR in 6 months and increased monthly credit consumption 5x",
+          "Cut time-to-value by 15 minutes, reducing early user drop-off",
+          "Shipped features 10x faster with AI-assisted development, keeping code review standards",
+          "Mentored early-career engineers on technical judgment and aligning execution with product strategy",
         ],
       },
-      {
-        org: "simpleenergy",
-        points: [
-          "Launched a Shopify marketplace that sold $800K in its first 3 months",
-          "Patented an Energy Rebate Engine that cut processing from 6 weeks to real time",
-        ],
-      },
-      {
-        org: "sendgrid",
-        points: [
-          "Built the Email Template Engine used by 50,000 non-technical users",
-        ],
-      },
-    ],
-    links: [
-      { label: "Patent US 20210342877", url: "https://patents.google.com/patent/US20210342877A1/en" },
-      { label: "ethopass.com", url: "https://www.ethopass.com" },
-    ],
-  },
-
-  "developer-relations": {
-    summary:
-      "Building the demos, SDKs and content that get developers to a first API call.",
-    work: [
       {
         org: "deepgram",
         points: [
-          "Built 50 demo apps for real-world use cases that drove API adoption",
-          "Owned developer experience end to end, with usage passing 1B API calls",
+          "Owned developer experience end to end for the voice AI platform, growing API usage past 1B calls",
+          "Set up an internal API spec process that shortened product development cycles",
+          "Managed a team of 4 engineers shipping SDKs in 4 languages",
+          "Launched new docs (CSAT above 90%) and a developer community of 7,000 members",
         ],
       },
       {
         org: "apollo",
         points: [
-          "Wrote technical blogs on Apollo Client",
-          "Contributed code to 15 open-source repos",
+          "Set product strategy and quarterly OKRs for the iOS, Kotlin and Web clients across 3 engineering teams",
+          "Grew open-source adoption 40%",
+          "Ran 60 user interviews and surveys (Double Diamond) to prioritize the roadmap",
         ],
       },
       {
         org: "newrelic",
-        points: ["Contributed code to 50 open-source repos"],
+        points: [
+          "Developed and executed product strategy for the developer enablement platform",
+          "Launched open-source docs and observability quickstarts that get thousands of developers monitoring in under 10 minutes",
+        ],
+      },
+      {
+        org: "ethopass",
+        points: [
+          "First product hire: built the roadmap, backlog and agile sprint process",
+          "Defined customer use cases and requirements for the authentication platform",
+          "Built the Ethopass marketing site and the developer docs site",
+        ],
+      },
+      {
+        org: "jumpcloud",
+        points: [
+          "Introduced an API-first strategy across RADIUS, SAMBA, LDAP and SSO",
+          "Shipped User/System Groups, Samba Server Authentication, enhanced MFA and 15+ SSO connectors",
+          "Developed SDKs in 5 languages",
+        ],
+      },
+      {
+        org: "simpleenergy",
+        points: [
+          "Launched the eCommerce product line, driving 20x customer adoption growth",
+          "Built a Shopify marketplace that sold $800K in its first 3 months",
+          "Patented an Energy Rebate Engine that cut rebate processing from 6 weeks to real time",
+          "Managed a team of 6 engineers",
+        ],
+      },
+      {
+        org: "sendgrid",
+        points: [
+          "Built the Email Template Engine, used by 50,000 non-technical users to create transactional emails",
+          "Shipped API features and spam detection that reduced abuse complaints and improved sender reputation",
+          "Optimized the mail pipeline, increasing throughput and lowering infrastructure costs",
+        ],
       },
     ],
     links: [
+      { label: "Patent US 20210342877", url: "https://patents.google.com/patent/US20210342877A1/en" },
+      { label: "Deepgram docs", url: "https://developers.deepgram.com" },
+      { label: "Sixtyfour docs", url: "https://docs.sixtyfour.ai" },
+      { label: "newrelic-quickstarts", url: gh("newrelic/newrelic-quickstarts") },
+      { label: "Apollo blog posts", url: "https://www.apollographql.com/blog/author/jpvajda" },
+    ],
+  },
+
+  "developer-relations": {
+    summary:
+      "Building the demos, SDKs, docs and community that get developers to a first API call, at 7 developer-focused companies.",
+    work: [
+      {
+        org: "sixtyfour",
+        points: [
+          "Drove adoption with agent experiences, MCP integrations, API improvements, docs and technical demos, helping double MRR in 6 months",
+          "Cut time-to-value by 15 minutes with a better onboarding flow",
+        ],
+      },
+      {
+        org: "deepgram",
+        points: [
+          "Owned developer experience end to end, with usage passing 1B API calls",
+          "Built 50 demo apps for real-world use cases that drove API adoption",
+          "Developed SDKs in 4 languages and launched docs that raised CSAT above 90%",
+          "Launched the developer community and grew it to 7,000 members",
+        ],
+      },
+      {
+        org: "apollo",
+        points: [
+          "Led open-source growth for the iOS, Kotlin and Web clients, growing adoption 40%",
+          "Ran 60 user interviews and surveys to find developer friction points, then drove fixes across the platform",
+          "Wrote technical blogs on Apollo Client and contributed code to 15 open-source repos",
+        ],
+      },
+      {
+        org: "newrelic",
+        points: [
+          "Launched the open-source docs ecosystem and observability quickstarts, getting thousands of developers monitoring in under 10 minutes",
+          "Contributed code to 50 open-source repos",
+        ],
+      },
+      {
+        org: "jumpcloud",
+        points: [
+          "Created the API documentation and started the developer community from scratch",
+          "Developed SDKs in 5 languages",
+        ],
+      },
+      {
+        org: "ethopass",
+        points: ["Built the developer documentation site for the authentication platform"],
+      },
+      {
+        org: "sendgrid",
+        points: ["Wrote technical blogs to promote SendGrid features and API releases"],
+      },
+    ],
+    links: [
+      { label: "sixtyfour-demos", url: gh("sixtyfour-ai/sixtyfour-demos") },
+      { label: "sixtyfour-ai/notebooks", url: gh("sixtyfour-ai/notebooks") },
+      { label: "sixtyfour-ai/skills", url: gh("sixtyfour-ai/skills") },
       { label: "deepgram-starters", url: gh("deepgram-starters") },
       { label: "deepgram-demos-flux-agent", url: gh("deepgram-devs/deepgram-demos-flux-agent") },
+      { label: "deepgram/community", url: gh("deepgram/community") },
       { label: "Apollo blog posts", url: "https://www.apollographql.com/blog/author/jpvajda" },
       { label: "newrelic/developer-website", url: gh("newrelic/developer-website") },
     ],
@@ -83,15 +165,26 @@ export const details = {
 
   "plg-growth": {
     summary:
-      "Designing funnels, onboarding and expansion loops that turn API users into paying customers.",
+      "Designing the funnels, onboarding, docs and demos that turn developers into users and users into paying customers.",
     work: [
       {
         org: "sixtyfour",
         points: [
-          "Built the acquisition funnel, onboarding flow and expansion loops",
-          "Doubled MRR in 6 months and grew credit consumption 5x",
+          "Built the acquisition funnel, onboarding flow and expansion loops as the first product hire",
+          "Doubled MRR in 6 months and grew monthly credit consumption 5x",
           "Cut time-to-value by 15 minutes, reducing early drop-off",
         ],
+      },
+      {
+        org: "deepgram",
+        points: [
+          "Grew API usage past 1B calls through docs, SDKs and a 7,000-member community",
+          "Built 50 demo apps that directly contributed to API adoption",
+        ],
+      },
+      {
+        org: "apollo",
+        points: ["Led the open-source growth strategy that grew client adoption 40%"],
       },
       {
         org: "newrelic",
@@ -100,68 +193,119 @@ export const details = {
         ],
       },
       {
+        org: "jumpcloud",
+        points: ["Set an API-first strategy to grow API adoption"],
+      },
+      {
         org: "simpleenergy",
         points: ["Launched an eCommerce product line that grew customer adoption 20x"],
+      },
+      {
+        org: "sendgrid",
+        points: [
+          "Built the Email Template Engine so 50,000 non-technical users could self-serve",
+        ],
       },
     ],
     links: [
       { label: "sixtyfour-demos", url: gh("sixtyfour-ai/sixtyfour-demos") },
+      { label: "deepgram-starters", url: gh("deepgram-starters") },
       { label: "newrelic-quickstarts", url: gh("newrelic/newrelic-quickstarts") },
       { label: "New Relic Instant Observability", url: "https://newrelic.com/instant-observability" },
     ],
   },
-
   "data-analysis": {
     summary:
-      "Using usage data and user research to decide what to build and to check whether it worked.",
+      "Using usage data, revenue metrics and user research to decide what to build and to check whether it worked.",
     work: [
       {
         org: "sixtyfour",
         points: [
-          "Measured growth by MRR, credit consumption and time-to-value",
+          "Measured growth by MRR, credit consumption and time-to-value, and acted on early drop-off",
+          "Used agent tracing and observability to improve agent behavior",
+        ],
+      },
+      {
+        org: "deepgram",
+        points: [
+          "Tracked docs CSAT, which rose above 90% after the docs relaunch",
+          "Tracked API usage growth past 1B calls",
         ],
       },
       {
         org: "apollo",
         points: [
           "Ran 60 user interviews and surveys (Double Diamond) that shaped the roadmap",
+          "Set quarterly OKRs and tracked adoption growth of 40%",
         ],
       },
       {
-        org: "deepgram",
-        points: ["Tracked docs CSAT, which rose above 90% after the docs relaunch"],
+        org: "simpleenergy",
+        points: [
+          "Measured marketplace results: $800K in sales in the first 3 months and 20x adoption growth",
+        ],
+      },
+      {
+        org: "sendgrid",
+        points: [
+          "Improved deliverability and sender reputation scores and cut abuse complaints",
+          "Optimized mail pipeline throughput and infrastructure cost",
+        ],
+      },
+      {
+        org: "personal",
+        points: [
+          "braintrust-demo: learning project for Braintrust and AI evals",
+          "arize-ai-demo: demo of using production signals to improve agents with Arize",
+          "pydantic-demo: demo of Pydantic Logfire and AI evals",
+        ],
       },
     ],
     links: [
-      { label: "labelparse", url: gh("jpvajda/labelparse") },
-      { label: "languageparse", url: gh("jpvajda/languageparse") },
       { label: "braintrust-demo (AI evals)", url: gh("jpvajda/braintrust-demo") },
       { label: "arize-ai-demo", url: gh("jpvajda/arize-ai-demo") },
+      { label: "pydantic-demo (Logfire + evals)", url: gh("jpvajda/pydantic-demo") },
     ],
   },
-
   "developer-community": {
-    summary: "Starting developer communities from nothing and growing them.",
+    summary: "Starting developer communities from nothing and growing them, in closed and open-source ecosystems.",
     work: [
       {
         org: "deepgram",
         points: ["Launched the Deepgram developer community and grew it to 7,000 members"],
       },
       {
+        org: "apollo",
+        points: [
+          "Led open-source growth for the iOS, Kotlin and Web clients, growing adoption 40%",
+          "Contributed code to 15 open-source repos",
+        ],
+      },
+      {
         org: "jumpcloud",
         points: ["Started the developer community from scratch and set up community management"],
       },
     ],
-    links: [{ label: "deepgram/community", url: gh("deepgram/community") }],
+    links: [
+      { label: "deepgram/community", url: gh("deepgram/community") },
+      { label: "apollo-client", url: gh("apollographql/apollo-client") },
+    ],
   },
-
   "technical-documentation": {
     summary:
-      "Writing and running docs as a product: information architecture, quickstarts and API references.",
+      "Writing and running docs as a product: information architecture, quickstarts, API references and technical blogs.",
     work: [
+      {
+        org: "sixtyfour",
+        points: ["Shipped docs and technical demos as part of the adoption push that doubled MRR"],
+      },
       {
         org: "deepgram",
         points: ["Launched new developer docs that raised CSAT above 90%"],
+      },
+      {
+        org: "apollo",
+        points: ["Wrote technical blogs on Apollo Client capabilities"],
       },
       {
         org: "newrelic",
@@ -178,29 +322,38 @@ export const details = {
         org: "jumpcloud",
         points: ["Created the API documentation"],
       },
+      {
+        org: "sendgrid",
+        points: ["Wrote technical blogs to promote new features"],
+      },
     ],
     links: [
       { label: "Deepgram docs", url: "https://developers.deepgram.com" },
       { label: "Sixtyfour docs", url: "https://docs.sixtyfour.ai" },
-      { label: "newrelic/docs-website", url: gh("newrelic/docs-website") },
-      { label: "newrelic/developer-website", url: gh("newrelic/developer-website") },
+      { label: "Apollo docs", url: "https://www.apollographql.com/docs" },
+      { label: "New Relic docs", url: "https://docs.newrelic.com/" },
+      { label: "SendGrid docs", url: "https://www.twilio.com/docs/sendgrid" },
     ],
   },
-
   "api-development": {
     summary: "Running APIs as products, from the spec through to the SDKs that call them.",
     work: [
       {
+        org: "sixtyfour",
+        points: ["Shipped API improvements and MCP integrations that drove adoption"],
+      },
+      {
         org: "deepgram",
         points: [
-          "Set up an internal API spec process that shortened dev cycles",
-          "Grew API usage past 1B calls",
+          "Set up an internal API spec process that shortened dev cycles and made APIs consistent across teams",
+          "Developed SDKs in 4 languages and grew API usage past 1B calls",
         ],
       },
       {
         org: "jumpcloud",
         points: [
           "Introduced an API-first strategy across RADIUS, SAMBA, LDAP and SSO",
+          "Developed SDKs in 5 languages",
         ],
       },
       {
@@ -211,12 +364,27 @@ export const details = {
     links: [
       { label: "deepgram-api-specs", url: gh("deepgram/deepgram-api-specs") },
       { label: "starter-contracts", url: gh("deepgram/starter-contracts") },
+      { label: "deepgram-python-sdk", url: gh("deepgram/deepgram-python-sdk") },
+      { label: "deepgram-js-sdk", url: gh("deepgram/deepgram-js-sdk") },
+      { label: "deepgram-go-sdk", url: gh("deepgram/deepgram-go-sdk") },
+      { label: "deepgram-dotnet-sdk", url: gh("deepgram/deepgram-dotnet-sdk") },
+      { label: "jcapi-go", url: gh("TheJumpCloud/jcapi-go") },
     ],
   },
-
   strategy: {
     summary: "Setting product strategy and OKRs, and keeping engineering teams aligned to them.",
     work: [
+      {
+        org: "sixtyfour",
+        points: ["Designed the PLG motion as the first product hire"],
+      },
+      {
+        org: "deepgram",
+        points: [
+          "Owned developer experience end to end across docs, SDKs, demos and community",
+          "Set up the internal API spec process used across teams",
+        ],
+      },
       {
         org: "apollo",
         points: [
@@ -233,13 +401,15 @@ export const details = {
         points: ["Created the product strategy, roadmap and backlog process"],
       },
       {
+        org: "jumpcloud",
+        points: ["Introduced the API-first product strategy"],
+      },
+      {
         org: "simpleenergy",
         points: ["Directed strategy for the eCommerce Marketplace and Engagement Platform"],
       },
     ],
-    links: [
-      { label: "Apollo blog posts", url: "https://www.apollographql.com/blog/author/jpvajda" },
-    ],
+    links: [],
   },
 
   /* ---------- Skills ---------- */
@@ -259,6 +429,7 @@ export const details = {
         points: [
           "downfolio: a TypeScript CLI that generates resumes with AI",
           "This site: React, Vite and Tailwind",
+          "excelsior-site: website for a PRT and somatic coaching practice",
         ],
       },
     ],
@@ -266,6 +437,7 @@ export const details = {
       { label: "deepgram-js-sdk", url: gh("deepgram/deepgram-js-sdk") },
       { label: "apollo-client", url: gh("apollographql/apollo-client") },
       { label: "downfolio", url: gh("jpvajda/downfolio") },
+      { label: "excelsior-site", url: gh("jpvajda/excelsior-site") },
       { label: "portfolio", url: gh("jpvajda/portfolio") },
     ],
   },
@@ -396,6 +568,9 @@ export const details = {
     ],
     links: [
       { label: "deepgram-python-sdk", url: gh("deepgram/deepgram-python-sdk") },
+      { label: "deepgram-js-sdk", url: gh("deepgram/deepgram-js-sdk") },
+      { label: "deepgram-go-sdk", url: gh("deepgram/deepgram-go-sdk") },
+      { label: "deepgram-dotnet-sdk", url: gh("deepgram/deepgram-dotnet-sdk") },
       { label: "deepgram-rust-sdk", url: gh("deepgram/deepgram-rust-sdk") },
       { label: "jcapi-ruby", url: gh("TheJumpCloud/jcapi-ruby") },
       { label: "jcapi-java", url: gh("TheJumpCloud/jcapi-java") },
@@ -403,26 +578,29 @@ export const details = {
   },
 
   "prompt-context-engineering": {
-    summary: "Giving models the right context through skills, templates and evals.",
+    summary: "Giving models the right context through skills, agent workflows and observability.",
     work: [
       {
         org: "sixtyfour",
-        points: ["Built agent experiences and skills that give agents product context"],
+        points: [
+          "Built agent experiences and skills that give agents product context",
+          "Used agent tracing and observability to improve agent behavior",
+        ],
       },
       {
-        org: "personal",
+        org: "deepgram",
         points: [
-          "downfolio: generates tailored resumes from markdown templates",
-          "Eval projects to measure prompt quality (Braintrust, Pydantic Logfire)",
-          "Analyzed a podcast transcript with Deepgram and ChatGPT",
+          "Brought AI-assisted development workflows into the team's engineering process",
+          "Used them to deliver SDKs and starter apps 10x faster",
+          "Applied them across the SDKs, the starter apps and 50 demo applications",
         ],
       },
     ],
     links: [
       { label: "sixtyfour-ai/skills", url: gh("sixtyfour-ai/skills") },
-      { label: "downfolio", url: gh("jpvajda/downfolio") },
-      { label: "braintrust-demo", url: gh("jpvajda/braintrust-demo") },
-      { label: "how-we-broke-devrel", url: gh("jpvajda/how-we-broke-devrel") },
+      { label: "deepgram-starters", url: gh("deepgram-starters") },
+      { label: "deepgram-python-sdk", url: gh("deepgram/deepgram-python-sdk") },
+      { label: "deepgram-js-sdk", url: gh("deepgram/deepgram-js-sdk") },
     ],
   },
 
@@ -431,7 +609,10 @@ export const details = {
     work: [
       {
         org: "sixtyfour",
-        points: ["Shipped features 10x faster with AI-assisted development and code review"],
+        points: [
+          "Shipped features 10x faster with AI-assisted development and code review",
+          "Committed over 100 PRs to production",
+        ],
       },
       {
         org: "deepgram",
@@ -439,10 +620,19 @@ export const details = {
       },
       {
         org: "personal",
-        points: ["Built this portfolio with coding agents"],
+        points: [
+          "Built this portfolio with coding agents",
+          "excelsior-site: website for a PRT and somatic coaching practice",
+          "temporal-learning: learning project for Temporal",
+        ],
       },
     ],
     links: [
+      { label: "deepgram-starters", url: gh("deepgram-starters") },
+      { label: "deepgram-python-sdk", url: gh("deepgram/deepgram-python-sdk") },
+      { label: "deepgram-js-sdk", url: gh("deepgram/deepgram-js-sdk") },
+      { label: "deepgram-go-sdk", url: gh("deepgram/deepgram-go-sdk") },
+      { label: "deepgram-dotnet-sdk", url: gh("deepgram/deepgram-dotnet-sdk") },
       { label: "portfolio", url: gh("jpvajda/portfolio") },
       { label: "excelsior-site", url: gh("jpvajda/excelsior-site") },
       { label: "temporal-learning", url: gh("jpvajda/temporal-learning") },
@@ -467,6 +657,13 @@ export const details = {
         org: "sendgrid",
         points: ["Shipped spam detection that cut abuse complaints"],
       },
+      {
+        org: "personal",
+        points: [
+          "keycard-demo: demo of agent identity, per-tool-call credentials and action logs with Keycard",
+          "niobium-demo: demo of computing on encrypted data with fully homomorphic encryption (Niobium)",
+        ],
+      },
     ],
     links: [
       { label: "keycard-demo (agent identity)", url: gh("jpvajda/keycard-demo") },
@@ -490,13 +687,19 @@ export const details = {
       },
       {
         org: "deepgram",
-        points: ["Contributed to Deepgram's open-source repo template"],
+        points: [
+          "Worked on Deepgram's open-source API specs, starter apps and SDKs",
+          "Contributed to Deepgram's open-source repo template",
+        ],
       },
     ],
     links: [
       { label: "newrelic/opensource-website", url: gh("newrelic/opensource-website") },
       { label: "apollo-kotlin", url: gh("apollographql/apollo-kotlin") },
       { label: "apollo-ios", url: gh("apollographql/apollo-ios") },
+      { label: "deepgram-api-specs", url: gh("deepgram/deepgram-api-specs") },
+      { label: "deepgram-starters", url: gh("deepgram-starters") },
+      { label: "deepgram-python-sdk", url: gh("deepgram/deepgram-python-sdk") },
       { label: "deepgram/oss-repo-template", url: gh("deepgram/oss-repo-template") },
     ],
   },
@@ -513,17 +716,28 @@ export const details = {
         points: ["Designed the onboarding flow, cutting time-to-value by 15 minutes"],
       },
       {
+        org: "deepgram",
+        points: [
+          "Made it easier for developers to get started with the Deepgram Console, with sign-up and onboarding done in under 10 minutes",
+        ],
+      },
+      {
         org: "ethopass",
-        points: ["Built ethopass.com"],
+        points: ["Built the Ethopass marketing site"],
       },
       {
         org: "personal",
-        points: ["Designed this site and the Excelsior site"],
+        points: [
+          "Designed this portfolio site",
+          "excelsior-site: designed and built the website for a PRT and somatic coaching practice",
+        ],
       },
     ],
     links: [
       { label: "excelsior-site", url: gh("jpvajda/excelsior-site") },
-      { label: "storybook-chromatic-test-app", url: gh("jpvajda/storybook-chromatic-test-app") },
+      { label: "sixtyfour.ai", url: "https://www.sixtyfour.ai/" },
+      { label: "Deepgram Console", url: "https://console.deepgram.com/" },
+      { label: "SendGrid dynamic email templates", url: "https://www.twilio.com/en-us/products/email-api/dynamic-email-templates" },
       { label: "portfolio", url: gh("jpvajda/portfolio") },
     ],
   },

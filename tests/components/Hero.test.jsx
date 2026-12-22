@@ -12,14 +12,14 @@ describe("Hero", () => {
     render(<Hero />);
     expect(
       screen.getByText(
-        /Developer Experience • Product Led Growth • Product Leader/
+        /^Product Led Growth • Product Leader • Developer Experience$/
       )
     ).toBeInTheDocument();
   });
 
   it("renders bio text", () => {
     render(<Hero />);
-    expect(screen.getByText(/Hey there! 👋/)).toBeInTheDocument();
+    expect(screen.getByText(/I'm a 0→1 builder with 14 years/)).toBeInTheDocument();
   });
 
   it("has proper aria-labelledby attribute", () => {
