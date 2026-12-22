@@ -12,14 +12,14 @@ describe("Hero", () => {
     render(<Hero />);
     expect(
       screen.getByText(
-        /Developer Experience • Product Led Growth • Product Leader/
+        /^Product Led Growth • Product Leader • Developer Experience$/
       )
     ).toBeInTheDocument();
   });
 
   it("renders bio text", () => {
     render(<Hero />);
-    expect(screen.getByText(/Hey there! 👋/)).toBeInTheDocument();
+    expect(screen.getByText(/I'm a 0→1 builder with 14 years/)).toBeInTheDocument();
   });
 
   it("has proper aria-labelledby attribute", () => {
@@ -33,5 +33,13 @@ describe("Hero", () => {
     expect(
       screen.getByRole("button", { name: /contact/i })
     ).toBeInTheDocument();
+  });
+
+  it("renders the profile portrait with alt text and dimensions", () => {
+    render(<Hero />);
+    const img = screen.getByRole("img", { name: "Portrait of John P. Vajda" });
+    expect(img).toHaveAttribute("width", "320");
+    expect(img).toHaveAttribute("height", "320");
+    expect(img.getAttribute("srcset")).toMatch(/320w.*640w/);
   });
 });

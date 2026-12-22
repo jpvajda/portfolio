@@ -1,13 +1,13 @@
 import React from "react";
 import { Helmet } from "react-helmet";
-import Hero from "./components/Hero";
+import { Routes, Route } from "react-router-dom";
 import NavBar from "./components/NavBar";
 import WorkMarquee from "./components/WorkMarquee";
-import GenericCard from "./components/GenericCard";
-import { competencies } from "./data/competencies";
-import { skills } from "./data/skills";
-import { certifications } from "./data/certifications";
 import Footer from "./components/Footer";
+import ScrollManager from "./components/ScrollManager";
+import HomePage from "./pages/HomePage";
+import DetailPage from "./pages/DetailPage";
+import NotFound from "./pages/NotFound";
 
 function App() {
   return (
@@ -60,96 +60,22 @@ function App() {
       >
         Skip to main content
       </a>
-      <NavBar></NavBar>
-      <WorkMarquee></WorkMarquee>
+      <ScrollManager />
+      <NavBar />
+      <WorkMarquee />
       <main id="main-content">
-        <Hero></Hero>
-
-        {/* Core Competencies Section */}
-        <section
-          id="competencies"
-          className="competencies py-14 px-4 md:px-8 lg:px-16"
-          aria-labelledby="competencies-heading"
-        >
-          <div className="max-w-5xl mx-auto">
-            {/* Section Header */}
-            <div className="mb-12">
-              <h2
-                id="competencies-heading"
-                className="text-4xl md:text-5xl font-bold text-terminal-text-primary font-mono mb-2"
-              >
-                /competencies
-              </h2>
-            </div>
-
-            {/* Competencies Grid - 4 columns */}
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-              {competencies.map((competency) => (
-                <GenericCard key={competency.id} item={competency} />
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Technical Skills Section */}
-        <section
-          id="skills"
-          className="skills py-14 px-4 md:px-8 lg:px-16"
-          aria-labelledby="skills-heading"
-        >
-          <div className="max-w-5xl mx-auto">
-            {/* Section Header */}
-            <div className="mb-12">
-              <h2
-                id="skills-heading"
-                className="text-4xl md:text-5xl font-bold text-terminal-text-primary font-mono mb-2"
-              >
-                /skills
-              </h2>
-            </div>
-
-            {/* Skills Grid - 4 columns */}
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-              {skills.map((skill) => (
-                <GenericCard key={skill.id} item={skill} />
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <section
-          id="certifications"
-          className="certifications py-14 px-4 md:px-8 lg:px-16"
-          aria-labelledby="certifications-heading"
-        >
-          <div className="max-w-5xl mx-auto">
-            {/* Section Header */}
-            <div className="mb-12">
-              <h2
-                id="certifications-heading"
-                className="text-4xl md:text-5xl font-bold text-terminal-text-primary font-mono mb-2"
-              >
-                /certifications
-              </h2>
-            </div>
-
-            {/* Certifications Grid - 3 columns */}
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {certifications.map((cert) => (
-                <GenericCard
-                  key={cert.id}
-                  item={{
-                    ...cert,
-                    icon: "ClipboardDocumentCheckIcon",
-                  }}
-                />
-              ))}
-            </div>
-          </div>
-        </section>
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route
+            path="/competencies/:slug"
+            element={<DetailPage section="competencies" />}
+          />
+          <Route path="/skills/:slug" element={<DetailPage section="skills" />} />
+          <Route path="*" element={<NotFound />} />
+        </Routes>
       </main>
 
-      <Footer></Footer>
+      <Footer />
     </div>
   );
 }

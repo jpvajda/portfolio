@@ -1,12 +1,13 @@
 import React from "react";
 import PropTypes from "prop-types";
-import * as HeroIcons from "@heroicons/react/24/outline";
+import { Link } from "react-router-dom";
+import { getIcon } from "../utils/icons";
 
-const GenericCard = ({ item }) => {
+const GenericCard = ({ item, to }) => {
   const { title, description, icon, link, linkText, category, organization } =
     item;
 
-  const IconComponent = HeroIcons[icon] || HeroIcons.CommandLineIcon;
+  const IconComponent = getIcon(icon);
   const label = category || organization;
 
   return (
@@ -37,12 +38,30 @@ const GenericCard = ({ item }) => {
         />
 
         <h3 className="text-lg font-semibold text-terminal-text-primary mb-2 font-sans leading-snug">
-          {title}
+          {to ? (
+            <Link
+              to={to}
+              className="after:absolute after:inset-0 after:rounded-xl after:content-[''] focus-visible:outline-none focus-visible:after:ring-2 focus-visible:after:ring-terminal-green"
+            >
+              {title}
+            </Link>
+          ) : (
+            title
+          )}
         </h3>
 
         <p className="text-terminal-text-secondary text-sm leading-relaxed mb-4">
           {description}
         </p>
+
+        {to && (
+          <span
+            className="mt-auto pt-2 font-mono text-xs text-terminal-text-tertiary group-hover:text-terminal-green transition-colors"
+            aria-hidden="true"
+          >
+            $ cat details →
+          </span>
+        )}
 
         {link && linkText && (
           <div className="mt-auto pt-2">
@@ -73,6 +92,7 @@ GenericCard.propTypes = {
     link: PropTypes.string,
     linkText: PropTypes.string,
   }).isRequired,
+  to: PropTypes.string,
 };
 
 export default GenericCard;

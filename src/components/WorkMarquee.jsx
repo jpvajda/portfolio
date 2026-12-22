@@ -1,6 +1,6 @@
 import React from "react";
 import { companies } from "../data/companies";
-import * as HeroIcons from "@heroicons/react/24/outline";
+import { getIcon, BuildingOffice2Icon } from "../utils/icons";
 
 const WorkMarquee = () => {
   // Duplicate companies array for seamless infinite scrolling
@@ -18,7 +18,7 @@ const WorkMarquee = () => {
           <div className="flex animate-scroll-marquee whitespace-nowrap gap-0">
             {duplicatedCompanies.map((company, index) => {
               const IconComponent =
-                HeroIcons[company.icon] || HeroIcons.BuildingOffice2Icon;
+                getIcon(company.icon, BuildingOffice2Icon);
               return (
                 <div
                   key={`${company.id}-${index}`}
