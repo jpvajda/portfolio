@@ -36,6 +36,7 @@ Visit `http://localhost:3000/` in your browser.
 - **Tailwind CSS** - Utility-first CSS framework
 - **Vite** - Fast build tool and dev server
 - **Vitest** - Fast unit test framework
+- **React Router** - Client-side routing for skill and competency pages
 - **Headless UI** - Unstyled, accessible UI components
 - **Heroicons** - Beautiful hand-crafted SVG icons
 
@@ -45,26 +46,40 @@ Visit `http://localhost:3000/` in your browser.
 portfolio/
 ├── src/
 │   ├── components/          # React components
-│   │   ├── GenericCard.jsx  # Reusable card component (competencies, skills, certs)
-│   │   ├── Hero.jsx         # Hero section
+│   │   ├── GenericCard.jsx  # Card for competencies, skills, certs (links to detail pages)
+│   │   ├── Hero.jsx         # Intro with profile portrait
 │   │   ├── NavBar.jsx       # Navigation bar
+│   │   ├── SectionGrid.jsx  # Home page section heading + card grid
+│   │   ├── ScrollManager.jsx # Scroll to top / hash target on route change
 │   │   ├── Footer.jsx       # Footer with social links
-│   │   ├── ModeToggle.jsx   # Dark/light mode toggle
 │   │   └── MyModal.jsx      # Contact modal
-│   ├── data/                # Data files
-│   │   ├── competencies.js  # Core competencies data
-│   │   ├── skills.js         # Technical skills data
-│   │   ├── certifications.js # Certifications data
-│   │   └── references.js     # Social links data
-│   ├── assets/              # Images and static assets
+│   ├── pages/
+│   │   ├── HomePage.jsx     # /
+│   │   ├── DetailPage.jsx   # /competencies/:slug and /skills/:slug
+│   │   └── NotFound.jsx     # Unknown routes
+│   ├── data/
+│   │   ├── competencies.js  # Competency cards (with slugs)
+│   │   ├── skills.js        # Skill cards (with slugs)
+│   │   ├── details.js       # Detail page content: roles, resume points, proof links
+│   │   ├── certifications.js
+│   │   └── references.js    # Social links
+│   ├── utils/
+│   │   ├── sections.js      # Slug lookup, prev/next, route list
+│   │   └── icons.js         # Explicit Heroicons map
+│   ├── assets/              # Profile image (WebP)
 │   ├── index.css            # Global styles and CSS variables
-│   └── App.jsx              # Main app component
+│   └── App.jsx              # Layout + routes
+├── tests/                   # Vitest + Testing Library
 ├── public/                  # Static files
-├── refactor_specs/          # Design and workflow documentation
-├── tailwind.config.js       # Tailwind configuration
-├── vite.config.js           # Vite configuration
-└── vitest.config.js         # Vitest configuration
+├── tailwind.config.js
+├── vite.config.js           # Also writes dist/<route>/index.html + 404.html for GitHub Pages
+└── vitest.config.js
 ```
+
+### Routing on GitHub Pages
+
+GitHub Pages has no SPA fallback, so the build copies `index.html` into a folder for every detail route (for example `dist/skills/go/index.html`). Deep links return 200, and any other path falls back to `404.html`, which renders the in-app not-found page. To add a page, add a card with a `slug` and a matching entry in `src/data/details.js`.
+
 ## 🧪 Testing
 
 ### Run Tests

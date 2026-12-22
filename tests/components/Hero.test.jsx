@@ -34,4 +34,12 @@ describe("Hero", () => {
       screen.getByRole("button", { name: /contact/i })
     ).toBeInTheDocument();
   });
+
+  it("renders the profile portrait with alt text and dimensions", () => {
+    render(<Hero />);
+    const img = screen.getByRole("img", { name: "Portrait of John P. Vajda" });
+    expect(img).toHaveAttribute("width", "320");
+    expect(img).toHaveAttribute("height", "320");
+    expect(img.getAttribute("srcset")).toMatch(/320w.*640w/);
+  });
 });

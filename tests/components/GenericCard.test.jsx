@@ -1,5 +1,6 @@
 import { describe, it, expect } from "vitest";
 import { render, screen } from "@testing-library/react";
+import { MemoryRouter } from "react-router-dom";
 import GenericCard from "../../src/components/GenericCard";
 
 describe("GenericCard", () => {
@@ -53,5 +54,22 @@ describe("GenericCard", () => {
     render(<GenericCard item={mockItem} />);
     const article = screen.getByRole("article");
     expect(article).toHaveAttribute("aria-label", "Test Skill");
+  });
+
+  it("links the card title to a detail page when `to` is provided", () => {
+    render(
+      <MemoryRouter>
+        <GenericCard item={mockItem} to="/skills/test-skill" />
+      </MemoryRouter>
+    );
+    const link = screen.getByRole("link", { name: "Test Skill" });
+    expect(link).toHaveAttribute("href", "/skills/test-skill");
+    expect(link).not.toHaveAttribute("target");
+    expect(screen.getByText(/cat details/)).toBeInTheDocument();
+  });
+
+  it("does not show the details hint without `to`", () => {
+    render(<GenericCard item={mockItem} />);
+    expect(screen.queryByText(/cat details/)).not.toBeInTheDocument();
   });
 });

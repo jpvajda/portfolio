@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import {
   Disclosure,
   DisclosureButton,
@@ -11,42 +12,46 @@ function NavBar() {
       className="navbar sticky top-0 z-40 border-b border-white/10 bg-terminal-bg-secondary/85 backdrop-blur-md px-4 py-3 md:px-8"
       aria-label="Main navigation"
     >
-      {({ open }) => (
+      {({ open, close }) => (
         <>
           <div className="flex justify-between items-center">
-            <span className="navbar-brand terminal-text text-2xl font-bold">
+            <Link
+              to="/"
+              className="navbar-brand terminal-text text-2xl font-bold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terminal-green rounded-sm"
+              aria-label="John P. Vajda, home"
+            >
               &gt; John P. Vajda
               <span className="terminal-cursor" aria-hidden="true">
                 _
               </span>
-            </span>
+            </Link>
 
             {/* Desktop Navigation */}
             <div
               className="hidden md:flex items-center gap-6"
               aria-label="Desktop navigation links"
             >
-              <a
+              <Link
                 className="navLink font-mono text-sm text-terminal-text-secondary hover:text-terminal-green transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terminal-green rounded-sm"
-                href="#competencies"
+                to="/#competencies"
                 aria-label="Navigate to Core Competencies section"
               >
                 [Competencies]
-              </a>
-              <a
+              </Link>
+              <Link
                 className="navLink font-mono text-sm text-terminal-text-secondary hover:text-terminal-green transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terminal-green rounded-sm"
-                href="#skills"
+                to="/#skills"
                 aria-label="Navigate to Technical Skills section"
               >
                 [Skills]
-              </a>
-              <a
+              </Link>
+              <Link
                 className="navLink font-mono text-sm text-terminal-text-secondary hover:text-terminal-green transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terminal-green rounded-sm"
-                href="#certifications"
+                to="/#certifications"
                 aria-label="Navigate to Certifications section"
               >
                 [Certifications]
-              </a>
+              </Link>
             </div>
 
             {/* Mobile Menu Button */}
@@ -77,27 +82,30 @@ function NavBar() {
             className="md:hidden mt-4 space-y-2"
             aria-label="Mobile navigation menu"
           >
-            <a
+            <Link
+              onClick={() => close()}
               className="block navLink font-mono text-sm text-terminal-text-secondary hover:text-terminal-green transition-colors py-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terminal-green rounded-sm"
-              href="#competencies"
+              to="/#competencies"
               aria-label="Navigate to Core Competencies section"
             >
               &gt; Competencies
-            </a>
-            <a
+            </Link>
+            <Link
+              onClick={() => close()}
               className="block navLink font-mono text-sm text-terminal-text-secondary hover:text-terminal-green transition-colors py-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terminal-green rounded-sm"
-              href="#skills"
+              to="/#skills"
               aria-label="Navigate to Technical Skills section"
             >
               &gt; Skills
-            </a>
-            <a
+            </Link>
+            <Link
+              onClick={() => close()}
               className="block navLink font-mono text-sm text-terminal-text-secondary hover:text-terminal-green transition-colors py-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terminal-green rounded-sm"
-              href="#certifications"
+              to="/#certifications"
               aria-label="Navigate to Certifications section"
             >
               &gt; Certifications
-            </a>
+            </Link>
           </DisclosurePanel>
         </>
       )}
